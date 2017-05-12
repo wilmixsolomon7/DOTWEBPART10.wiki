@@ -1,7 +1,10 @@
 Welcome to the DOTWEBPART10 wiki!
 ================================
 
-DOTWEBPART10   is  invented    by  wilmix   jemin   at  JDollar(JWEB)    and  it  is  used   in Linux platform  and  it  is  used  with  DOTWEB Advanced Business  at year  2017.
+
+DOTWEBPART10 is invented by wilmix jemin at JDollar(JWEB) at year 2017 and it is used in Linux platform
+
+and it is used with DOTWEB Advanced Business.
 
 
 The   DOTWEBPART10  sections  are
